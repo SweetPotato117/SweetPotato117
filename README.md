@@ -2,8 +2,8 @@
 
 <img src="https://media.giphy.com/headers/GitHub/w8ZJLtJbmuph.gif" alt="Banner" width="100%" />
 
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+## About Me
+- 💡 <em>Full-stack web developer skilled in responsive design, back-end development, and database integration. Always learning and refining my craft.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
@@ -54,4 +54,3 @@
   <!---->
 </div>
 
-<p align="center"><sub>Patrick Miguel Blas · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sweetpotato117">GitSkins</a></sub></p>
